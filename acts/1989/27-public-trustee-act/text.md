@@ -1,0 +1,4 @@
+# PUBLIC TRUSTEE ACT
+
+PUBLIC TRUSTEE ACT Act 27 of 1989 – 2 August 1989
+[Not reproduced.]
