@@ -34,6 +34,10 @@ What it does:
    Attorney General's consolidation or in the amending Acts of 2015, 2016 and 2025; the few
    known differences (footnote markers the consolidation prints, a line break) are listed in
    KNOWN and reported, not failed.
+6. foreign/united-kingdom/1889-interpretation-act/ (a reference text, not built by this script): the
+   Interpretation Act 1889 (52 & 53 Vict. c. 63) as enacted, named in s. 111(2). legislation.gov.uk publishes it only
+   as a page scan; the text was transcribed from that scan and proof-read: tools/constitution/ukscan.py checks it
+   word by word against a fresh OCR.
 """
 import argparse, datetime as dt, hashlib, os, re, shutil, subprocess, sys, tempfile, unicodedata, urllib.request
 
