@@ -1,0 +1,9 @@
+# SECOND SCHEDULE
+
+[Section 13]
+OATH OF SECRECY I ......................................................... hereby make oath/solemn affirmation as a ............................................................... and declare that in the discharge of my duties under the National Computer Board Act, I will deal with and regard all documents and information relating to the operations of the Board and to which I have access as SECRET AND CONFIDENTIAL and refrain from disclosing any such documents and information to any unauthorised person.
+Sworn/solemnly affirmed by the deponent in Chambers.
+This ......................... 20.............
+.........................................................
+Before me,
+District Magistrate for...........................
