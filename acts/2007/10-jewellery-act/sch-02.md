@@ -1,0 +1,8 @@
+# SECOND SCHEDULE
+
+[Section 9 (1)]
+ENGRAVING
+PART A
+18 Carats
+PART B
+22 Carats
