@@ -1,0 +1,13 @@
+# SCHEDULE
+
+[Sections 27 (1G) and 34 (2)]
+PART A – OATH OF OFFICE FOR CHAIRPERSON AND MEMBERS OF COMMISSION I, .................................................................................................., having been appointed as Chairperson/member* of the Equal Opportunities Commission under the Equal Opportunities Act, do swear/solemnly affirm* that I shall faithfully, impartially and to the best of my ability discharge the trust and perform the duties devolving upon me by such appointment and that I shall not without reasonable cause disclose any information imparted to me in the performance of such duties.
+(s) .............................................. Before me,
+(s) ......................................................
+President of the Republic Date: ..................................................
+* Delete as appropriate
+PART B – OATH OF OFFICE FOR PRESIDENT AND MEMBERS OF TRIBUNAL I, .................................................................................................., having been appointed as President/member* of the Equal Opportunities Tribunal under the Equal Opportunities Act, do swear/solemnly affirm* that I shall, to the best of my knowledge, judgment and ability, discharge the functions of my office and do right to all manner of people after the laws and usages of Mauritius without fear or favour, affection or ill-will.
+(s) .............................................. Before me,
+(s) ......................................................
+President of the Republic Date: ..................................................
+* Delete as appropriate
