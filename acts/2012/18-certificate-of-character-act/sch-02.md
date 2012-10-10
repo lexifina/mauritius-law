@@ -1,0 +1,6 @@
+# SECOND SCHEDULE
+
+[Section 5]
+OFFENCE Child Protection Act Sections 13A, 13B, 13C, 14, 15 Civil Status Act Sections 69, 70 Combating of Trafficking in Persons Act Section 11 Convention for the Suppression of the Financing of Terrorism Act Section 4 Criminal Code Sections 37 and 38, in so far as they affect the other offences mentioned in this Schedule, 50 to 76A, 77 to 191, 215, 216, 220 222, 223, 228, 229, 231, 232 to 260, 272 to 291, 300, 301 to 311, 322, 323, 330, 330A, 330B, 331, 332, 333, 333A, 334 to 351 Criminal Code (Supplementary) Act Sections 90, 103, 105, 106, 106A, 106B, 107, 109 (in so far as it affects the other offences mentioned in this Schedule)
+Dangerous Drugs Act Any offence under the Act District and Intermediate Courts (Criminal Jurisdiction) Act Section 126 (2)
+Financial Intelligence and Anti-Money Laundering Act Sections 3, 4 International Criminal Court Act Section 4 Interpretation and General Clauses Act Sections 2 and 45, with respect to attempts, in so far as they affect the other offences mentioned in this Schedule Piracy and Maritime Violence Act Sections 3 to 5 Prevention of Corruption Act Sections 4 to 17 Prevention of Terrorism Act Sections 3, 5 to 9, 12, 15
