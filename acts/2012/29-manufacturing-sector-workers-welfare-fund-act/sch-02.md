@@ -1,0 +1,4 @@
+# SECOND SCHEDULE
+
+[Section 2]
+RATE OF BASIC WAGE OR SALARY 30,000 rupees monthly
