@@ -1,0 +1,8 @@
+# SCHEDULE
+
+[Section 2]
+SPECIAL FUNDS Build Mauritius Fund Co-operative Development Fund Curatelle Fund Employees Welfare Fund Food Security Fund Local Infrastructure Fund Lotto Fund Manufacturing Adjustment and SME Development Fund Maurice Ile Durable Fund Morris Legacy Fund National Energy Fund National Habitat Fund National Infrastructure Development Fund National Parks and Conservation Fund National Pensions Fund National Resilience Fund National Solidarity Fund Non-Government Organisation Trust Fund Permanent Resident Investment Fund President Fund for Creative Writing in English
+SCHEDULE—continued Prime Minister’s Children Fund Prime Minister’s Cyclone Relief Fund Prime Minister’s Relief and Support Fund Recovered Assets Fund Special Fund for the Welfare of the Elderly Sugar Cane Disease Control Fund Sugar Industry Labour Welfare Fund Treasury Foreign Currency Management Fund Trust Fund for Excellence in Sports
+[Sch. amended by GN 188 of 2000 w.e.f. 25 November 2000; GN 45 of 2001; GN 60 of 2001; GN 23 of 2002 w.e.f. 15 March 2002; GN 24 of 2002; GN 115 of 2002; GN 126 of 2003; GN 196 of 2003; s. 134 (1) of Act 12 of 2005 w.e.f. 10 June 2005; GN 14 of 2005 w.e.f. 30 June 2002; GN 70 of 2005 w.e.f. 30 April 2005; GN 89 of 2006 w.e.f. 15 July 2006;
+GN 110 of 2008 w.e.f. 12 July 2008; GN 117 of 2008 w.e.f. 1 August 2008; GN 222 of 2011 w.e.f. 31 December 2011; s. 65 (3) of Act 9 of 2011 w.e.f. 1 February 2012; GN 17 of 2012;
+GN 107 of 2013 w.e.f. 18 May 2013; GN 289 of 2013 w.e.f. 1 January 2013; GN 3 of 2014 w.e.f. 23 December 2013; GN 38 of 2014 w.e.f. 15 March 2015; GN 152 of 2014 w.e.f. 1 August 2014; s. 15 of Act 1 of 2015 w.e.f. 1 January 2015; s. 19 (d) of Act 18 of 2016 w.e.f. 7 September 2016; GN 219 of 2016 w.e.f. 1 October 2016.]
