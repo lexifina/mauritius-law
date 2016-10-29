@@ -1,0 +1,4 @@
+# FIRST SCHEDULE
+
+[Sections 2 and 4]
+MAXIMUM SUM UNDER A CREDIT AGREEMENT 3 million rupees
