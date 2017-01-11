@@ -15,7 +15,6 @@ RULES APPLICABLE TO REGIONAL SPORTS COMMITTEES 1. General Every regional sports 
 (6) Where a minimum of 50 per cent of the members of a regional sports committee constituting the General Assembly of the regional sports committee so require, an election for the General Assembly of a regional sports committee shall be supervised by an officer deputed by the Electoral Commissioner.
 (7) A General Assembly of a regional sports committee shall be convened by the secretary of the Managing Committee of the regional sports committee at least 14 days before the General Assembly.
 (8) The representatives shall vote by raising of hands or by secret ballot where requested by a majority of representatives present.
-Sports Act
 (9) The representatives present at the General Assembly of a regional sports committee shall elect amongst themselves not less than 7 and not more than 11 persons to sit on the Managing Committee of the regional sports committee for a period of 4 years.
 (10) Notice of candidature for election to the Managing Committee of the regional sports committee shall be given to the secretary of the Managing Committee of the regional sports committee not later than 3 days before the date scheduled for the General Assembly of the regional sports committee.
 (11) Where there are fewer candidates than the required number, the General Assembly of the regional sports committee shall elect any representative present to complete the Managing Committee.
