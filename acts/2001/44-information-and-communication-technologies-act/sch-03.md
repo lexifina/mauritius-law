@@ -1,0 +1,9 @@
+# THIRD SCHEDULE
+
+[Section 32]
+OATH OF SECRECY I ............................................................................................... hereby make oath/solemn affirmation as a ............................................................................ .
+and declare that in the discharge of my duties under the Information and Communication Technologies Authority Act, I will deal with and regard all documents and information relating to the operations of the Information and Communication Technologies Authority and to which I have access as SECRET AND CONFIDENTIAL and refrain from delivering disclosing any such document and information to any unauthorised person.
+Sworn/solemnly affirmed by the deponent in Chambers, This ......................... 20.........
+..........................................................
+Before me,
+District Magistrate for ...............
