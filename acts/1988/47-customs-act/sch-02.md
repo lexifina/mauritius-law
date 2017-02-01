@@ -1,0 +1,9 @@
+# SECOND SCHEDULE
+
+[Section 135]
+SEARCH WARRANT In the discharge of my functions under the Customs Act, I hereby authorise you, the officers named hereunder, to enter the premises occupied by .................................
+and situated at ........................................................................................ and to search and inspect any goods and documents found therein and to seize such of those goods and documents as you may reasonably require for any examination, investigation or trial under that Act.
+Name of officers ..............................................................................................
+............................................................
+Director-General
+Customs Act
