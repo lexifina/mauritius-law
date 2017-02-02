@@ -1,0 +1,10 @@
+# TENTH SCHEDULE
+
+[Sections 15, 19 and 20]
+PART I – BUSINESS OR PROFESSION Accountant and/or auditor Advertising agent Adviser, including investment adviser and tax adviser Architect Attorney and/or solicitor Barrister having more than 2 years’ standing at the Bar Clearing and forwarding agent under the Customs Act Consultant, including legal consultant, tax consultant, management consultant and management company other than a holder of a management licence under the Financial Services Act Customs house broker under the Customs Act Engineer Estate agent Land surveyor
+Value Added Tax Act
+TENTH SCHEDULE—continued Marine surveyor Motor surveyor Notary Optician Project manager Property valuer Quantity surveyor Sworn auctioneer General sales agent of airlines Agent in the importation of second-hand motor cars or other motor vehicles
+PART II – BUSINESS Banking by a company holding a banking licence in respect of its banking transactions other than with non-residents and corporations holding a Global Business Licence under the Financial Services Act Management services by a holder of a management licence under the Financial Services Act in respect of services supplied other than those supplied to corporations holding a Category 1 Global Business Licence or a Category 2 Global Business Licence under that Act Services in respect of credit cards issued by companies other than banks to merchants accepting such credit cards as payment for the supply of goods or services
+[Note: For the purposes of item 2 (a) of Part II, no adjustment or refund shall be allowed in respect of the period before 1 September 2003.]
+[Tenth Sch. inserted by s. 31 (o) of Act 20 of 2002 w.e.f. 10 August 2002; repealed and replaced by s. 19 (n) of Act 18 of 2003 w.e.f. 1 October 2002 and 10 January 2003; amended by s. 19 (o) of Act 18 of 2003 w.e.f. 21 July 2003; s. 33 (l) of Act 14 of 2005 w.e.f. 1 July 2005; s. 31 (za) of Act 15 of 2006 w.e.f. 1 October 2006; s. 19 (o) of Act 37 of 2011 w.e.f.
+15 December 2011; s. 53 (u) of Act 9 of 2015 w.e.f. 1 July 2015.]
