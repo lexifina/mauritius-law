@@ -1,0 +1,6 @@
+# SEVENTH SCHEDULE
+
+[Section 131]
+POWERS OF DIRECTORS NOT TO BE DELEGATED
+[Sections 52, 56, 57 (3), 61, 64, 65, 69, 78, 81, 188, 246 and 247]
+Companies Act
