@@ -1,0 +1,5 @@
+# SEVENTH SCHEDULE
+
+[Section 50 (1)]
+ICZM COMMITTEE 1. The Ministry responsible for the subject of environment 2. The Ministry responsible for the subject of local government 3. The Ministry responsible for the subject of fisheries 4. The Ministry responsible for the subject of marine resources 5. The Ministry responsible for the subject of housing and lands 6. The Ministry responsible for the subject of shipping and port development 7. The Ministry responsible for the subject of tourism 8. The Ministry responsible for the subject of agriculture 9. The Ministry responsible for the subject of water resources 10. The Island Chief Executive or his representative 11. Every Municipal Council and every District Council 12. The National Coast Guard 13. The Police Force 14. The Waste Water Management Authority 15. Mauritius Ports Authority 16. The Meteorological Services 17. The University of Mauritius 18. The Mauritius Oceanography Institute 19. The Association des Hôteliers et Restaurateurs, Ile Maurice (AHRIM)
+20. The Beach Authority 21. The Police de l’Environnement 22. The Central Water Authority
