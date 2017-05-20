@@ -1,0 +1,5 @@
+# TENTH SCHEDULE
+
+[Section 17]
+MEANING OF SPECIFIED FRUITS 1. Specified fruits include—
+Avocado Pear commonly known as Avocat Banana " " " Banane Brazil Cherry " " " Cerise Citrus Fruits " " " Agrumes Coconut " " " Coco Custard Apple " " " Coeur de Boeuf Guava " " " Goyave Grapes " " " Raisin Indian Jujube " " " Masson Jack Fruit " " " Jacques Java Plum " " " Jamblon Jew Plum " " " Fruit de cythère Lichees " " " Letchis Longan or Dragon's Eye " " " Longane Loquat " " " Bibasse Mango " " " Mangue Palm Heart " " " Coeur de Palmiste Papaya " " " Papaye Passion Fruit " " " Fruit de la passion ou grenadille Pineapple " " " Ananas Plantain " " " Plantain Pomegranate " " " Grenade Rose Apple " " " Jamrosa Sour Sop " " " Corossol Star Fruit or Carambola " " " Carambole Sugar Apple or Sweet Sop " " " Atte Surinam Cherry " " " Roussaille Water Apple " " " Jamalac rouge ou blanc 2. The assessment of the effective acreage devoted to orchards with the specified fruits shall be made by the Mauritius Cane Industry Authority.
