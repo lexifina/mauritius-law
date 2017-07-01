@@ -1,0 +1,9 @@
+# SECOND SCHEDULE
+
+[Section 27]
+OATH OF CONFIDENTIALITY IN THE SUPREME COURT OF MAURITIUS I, ........................................................................................., being appointed Chairperson/member of Council/member of Committee/member of a Panel of Experts/Chief Executive Officer/Secretary/employee/consultant* do hereby swear/solemnly affirm* that I will, to the best of my judgment, act for the furtherance of the objects of the Council and shall not, on any account and at any time, disclose, otherwise than with the authorisation of the Council or where it is strictly necessary for the performance of my duties, any information of a confidential nature obtained by me in virtue of my official capacity.
+..........................................................
+Signature Taken before me, ..........................................................................................
+Master and Registrar, Supreme Court on .........................................................................................
+(* Delete as appropriate)
+[Second Sch., previously Third Sch., renamed by s. 10 (l) of Act 18 of 2008 w.e.f. 19 July 2008.]
