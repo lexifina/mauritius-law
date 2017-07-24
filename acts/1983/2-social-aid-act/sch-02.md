@@ -1,0 +1,9 @@
+# SECOND SCHEDULE
+
+[Section 6 (5)]
+WARRANT WHEREAS ...................., hereinafter called “the debtor”, is indebted to the Permanent Secretary in the sum of .................... rupees for the maintenance of his spouse/dependants and which sum is due by the debtor to the Permanent Secretary in virtue of an Order of the District Court of .................... dated ..........................
+NOW, THEREFORE, in order to secure and enforce payment of that sum so due by the debtor for the maintenance of his spouse/dependants, I, the Permanent Secretary, do hereby arrest and attach in the hands of you, .................... the employer, herein after called “the garnishee”, all salary or other sum of money not exceeding in amount the sum of .................... rupees as may be owing by you to the debtor provided that the attachment does not exceed one third of any such sum of money to which the debtor may be entitled, warning you not to pay over that sum, or any part of that sum, to any person other than myself.
+AND I further order you, the garnishee, within 8 days from the service of this attachment, to make and deliver to me a declaration in writing, signed by you specifying the amount due by you to the debtor, the nature of your debt, and payments on account, which you may have made in respect thereof, and also any attachment which, prior to the time of this attachment upon you, may have been lodged in your hands by any third parties claiming to be creditors of the debtor.
+............................................................
+Permanent Secretary, Ministry of Social Security ..........................................................
+Date
