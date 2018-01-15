@@ -1,0 +1,3 @@
+# THIRD SCHEDULE
+
+[Section 40E]
