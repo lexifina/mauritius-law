@@ -9,7 +9,7 @@ PART II – PAYMENT OF TAX 1. The rates specified in Category I of Part I shall 
 (a) subject to paragraph 1A, a plot of land which, on 1 January 1981, formed part of a larger extent of agricultural land which had a total acreage exceeding 10.5522 hectares (25 arpents) which may or may not have been subsequently subdivided into 2 or more lots;
 (b) the aggregate area of a plot of land prior to its subdivision for agricultural purposes, where the application for conversion is made within a period of 5 years of the date on which the deed witnessing the subdivision is transcribed;
 (c) land owned by a company, société or partnership, engaged in the business of sale and purchase of land, which has made an application for land conversion in respect of that land;
-(d) where land conversion is for the purpose of a Smart City project as specified in the Investment Promotion Act.
+(d) where land conversion is for the purpose of a Smart City project as specified in the Economic Development Board Act 2017.
 1A. Paragraph 1 shall not apply where the plot of land is in respect on an application made under section 28 (11) (b).
 2. The rates specified in Category II of Part I shall be applicable to any other agricultural land.
 3. The land conversion tax payable shall be computed by apportioning the acreages converted to the appropriate categories and by determining the total amount of tax payable on the aggregate area in each category.
@@ -27,6 +27,8 @@ to (xx) and the setting up or construction, as the case may be, does not start w
 (a) where land conversion is for the purpose of setting up a residential unit for the applicant's personal use or that of his ascendant or descendant;
 (b) where land conversion is for the purpose of a large investment project deemed by the Minister to be in the economic interest of Mauritius, and approved as such by Cabinet.
 10. Where an authority has lapsed, no further application in respect of the same land shall be considered within a period of 6 months of the date on which it has lapsed.
+[Part II amended by s. 28 (f) of Act 14 of 2005 w.e.f. 21 April 2005; s. 14 of Act 3 of 2007 w.e.f. 1 March 2007; s. 23 (f) of Act 1 of 2009 w.e.f. 16 April 2009; s. 29 (e) of Act 20 of 2011 w.e.f. 16 July 2011; s. 27 (c) of Act 26 of 2012 w.e.f. 22 December 2012; s. 10 of Act 15 of 2013 w.e.f. 29 June 2013; s. 17 of Act 34 of 2016 w.e.f. 1 January 2017;
+s. 42 (21) (c) of Act 11 of 2017 w.e.f. 15 January 2018.]
 Sugar Industry Efficiency Act
 PART III Where an authority for conversion granted under section 28 in respect of a land to which the rates applicable are the rates specified in Category 1 of Part I and where the land converted is in excess of 5 hectares, the applicant shall within a period of 2 years—
 (a) plough back at least 50 per cent of the proceeds arising from the conversion to sugar production at field or factory level or diversification within sugar;
