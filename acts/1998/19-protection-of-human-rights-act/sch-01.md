@@ -1,0 +1,9 @@
+# SCHEDULE
+
+[Section 3]
+OATH OF OFFICE FOR CHAIRPERSON AND DEPUTY CHAIRPERSONS OF COMMISSION AND MEMBERS OF DIVISIONS I, ............................................. having been appointed as Chairperson*/Deputy Chairperson*/member of the ............................................................. Division*, of the National Human Rights Commission under the Protection of Human Rights Act, do swear/solemnly affirm* that I shall faithfully, impartially and to the best of my ability discharge the trust and perform the duties devolving upon me by such appointment and that I shall not without reasonable cause disclose any information imparted to me in the performance of such duties.
+(s) .........................................
+Before me,
+(s) .................................................
+President of the Republic Date: .....................................
+* Delete as appropriate
