@@ -3,8 +3,9 @@
 [Section 11]
 MATTERS TO BE PROVIDED FOR BY THE RULES OF REGISTERED ASSOCIATIONS 1. The name of the association.
 2. The objects of the association.
-3. The mode of admission, rejection and removal of members, the keeping of an up-to-date register of members.
+3. The mode of admission, rejection and removal of members, the keeping of an up to date register of members.
 4. The mode of holding meetings, the right and mode of voting at such meetings.
+Registration of Associations Act
 5. The appointment and removal of officers.
 6. The investment of any funds, the keeping of full and accurate accounts by the treasurer and the audit of such accounts.
 7. The accounting period of the association, which shall be 12 months.
