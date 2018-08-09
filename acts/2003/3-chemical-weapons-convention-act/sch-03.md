@@ -1,12 +1,13 @@
 # THIRD SCHEDULE
 
 [Section 13]
-A. TOXIC CHEMICALS:
+A. TOXIC CHEMICALS
 (1) Phosgene: Carbonyl dichloride (75-44-5)
 (2) Cyanogen chloride (506-77-4)
 (3) Hydrogen cyanide (74-90-8)
 (4) Chloropicrin: Trichloronitromethane (76-06-2)
-B. PRECURSORS:
+Chemical Weapons Convention Act
+THIRD SCHEDULE—continued B. PRECURSORS
 (5) Phosphorus oxychloride (10025-87-3)
 (6) Phosphorus trichloride (7719-12-2)
 (7) Phosphorus pentachloride (10026-13-8)
