@@ -1,21 +1,20 @@
 # SECOND SCHEDULE
 
 [Section 12]
-A. TOXIC CHEMICALS:
-(1) Amiton: O, O-Diethyl S-[2-(diethylamino)ethyl]
-phosphorothiolate and corresponding alkylated or protanated salts (78-53-5)
+A. TOXIC CHEMICALS
+(1) Amiton: O, O-Diethyl S-[2-(diethylamino)ethyl] phosphorothiolate and corresponding alkylated or protanated salts (78-53-5)
 (2) PFIB: 1, 1, 3, 3, 3.-Pentafluoro-2-(trifluoromethyl)-I-
 propene (382-21-8)
+SECOND SCHEDULE—continued
 (3) BZ: 3-Quinuclidinyl benzilate (*)
 (6581-06-2)
-B. PRECURSORS:
+B. PRECURSORS
 (4) Chemicals, except for those listed in the First Schedule, containing a phosphorus atom to which is bonded one methyl, ethyl or propyl (normal or iso) group but not further carbon atoms,
 e.g.
 Methylphosphonyl dichloride (676-97-1)
 Dimethyl methylphosphonate (756-79-6)
 Exemptions: Fonofos: O-Ethyl S-phenyl
 Ethylphosphonothiolothionate (944-22-9)
-SECOND SCHEDULE—continued
 (5) N, N-Dialkyl (Me, Et, n-Pr or l-Pr) phosphoramidic dihalides
 (6) Dialkyl (Me, Et, n-Pr or l-Pr) N, N-dialkyl
 (Me, Et, n-Pr or l-Pr)-phosphoramidates
