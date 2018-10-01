@@ -4,8 +4,8 @@
 A private company may, in a constitution registered by it, exclude or modify any of the provisions of this Schedule to the extent permitted by the Act CONSTITUTION OF A PRIVATE COMPANY LIMITED BY SHARES 1. Issue of new shares New shares shall be issued in accordance with section 52 with the preemptive rights provided for under section 55.
 2. Transfer of shares Every change in the ownership of shares in the capital of the company shall be subject to the following limitations and restrictions—
 (a) Pre-emptive provisions
-No share in the capital of the company shall be sold or transferred by any shareholder unless and until the rights of pre-emption hereinafter conferred have been exhausted.
 Companies Act
+No share in the capital of the company shall be sold or transferred by any shareholder unless and until the rights of pre-emption hereinafter conferred have been exhausted.
 (b) Transfer notice and fair price
 (i) Every shareholder including the personal representative of a deceased shareholder or the assignee of the property of a bankrupt shareholder who desires to sell or transfer any share shall give notice in writing to the Board of such desire.
 (ii) Where the notice under subparagraph (i) includes several shares, it shall not operate as if it were a separate notice in respect of each such share, and the proposing transferor shall be under no obligation to sell or transfer some only of the shares specified in such notice.
