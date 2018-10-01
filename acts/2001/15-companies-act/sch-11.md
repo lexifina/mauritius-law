@@ -26,7 +26,7 @@ TWELFTH SCHEDULE—continued Items Matters in respect of which a fee shall be pa
 5. In the case of any other company—
 (a) at the time of its incorporation; and
 (b) in respect of every subsequent year.
-6. In the case of a commercial partnership Société commerciale including société commerciale de fait
+6. In the case of a commercial partnership Société commerciale including société commerciale de fait—
 (a) at the time of its registration; and
 (b) in respect of every subsequent year.
 PART II Items Matters in respect of which a fee shall be payable 1. For any certificate issued by the Registrar or for certifying any copy of extract of any document in the custody of the Registrar.
