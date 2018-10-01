@@ -10,6 +10,7 @@ MATTERS TO BE TREATED AS SUPPLY OF GOODS OR SERVICES 1. The sale, transfer or di
 5. Goods produced by applying to another person’s goods a treatment or process is a supply of goods.
 6. Where the possession of goods is transferred—
 (a) under an agreement for the sale of the goods; or
+Value Added Tax Act
 (b) under an agreement which expressly contemplates that the property also will pass at some time in the future (determined by, or ascertainable from, the agreement but in any case not later than when the goods are fully paid for), it is then in either case a supply of the goods.
 7. Where by or under the direction of a person carrying on a business, goods held or used for the purposes of the business are put to any private use or used, or made available to any person for use, for any purpose other than a purpose of the business, whether or not for a consideration that is a supply of goods.
 8. Any goods given as donation, any goods put to private use or any gift of goods made for any purpose other than for business is a supply of goods.
@@ -17,4 +18,3 @@ MATTERS TO BE TREATED AS SUPPLY OF GOODS OR SERVICES 1. The sale, transfer or di
 10. The development, sale or transfer of computer software is a supply of services.
 11. The leasing of, or other grant of the right to use, goods is a supply of services.
 12. The sale, transfer, assignment, or licensing of patents, copyrights, trademarks, software, and other proprietary information is a supply of services.
-Value Added Tax Act

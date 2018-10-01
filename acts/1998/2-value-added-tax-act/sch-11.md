@@ -2,7 +2,6 @@
 
 [Sections 53B and 53H]
 PART I – BUSINESS Hotel Hotel management Tour operator
-ELEVENTH SCHEDULE—continued
 PART II – RATE OF LEVY 0.85 per cent
 PART III – RATE OF LEVY —
 [Eleventh Sch. added by s. 31 (zb) of Act 15 of 2006 w.e.f. 1 July 2006; amended by s. 19 (p)
