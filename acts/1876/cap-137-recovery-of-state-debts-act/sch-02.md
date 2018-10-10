@@ -1,0 +1,19 @@
+# SECOND SCHEDULE
+
+[Section 3]
+Names of Debtors Amount of Debt Nature of Debt Debt when due
+A
+Direct tax or any debt provided that if not for taxes such debts do not exceed Rs 100
+B
+Certified under my hand this ..... day of .......................... in the year .............
+Port Louis, Mauritius
+(Signed) HB ................................
+In the District Court of .........
+SUMMONS TO PAY OR APPEAR Take notice that whereas you ...................... of the District of ...........................
+are indebted to the Government of Mauritius in the sum of .......... for .................
+You are hereby summoned to appear before the District Court of .................... on the .................... day of ......................... in the year ............... to show cause why a warrant of execution should not issue against your goods and chattels for the payment of the said sum.
+Provided that if you do, before the said return day, pay to the District Cashier of ..
+the said sum of .... and the sum of .... for the costs of this summons and service, and produce to me the said Cashier’s receipt for the above sums you will avoid further costs.
+Dated this ............. day of ........... in the year .................... and issued under my hand and the seal of the Court. (LS)
+(Signed) .....................................
+Clerk or Joint Clerk or Assistant Clerk
