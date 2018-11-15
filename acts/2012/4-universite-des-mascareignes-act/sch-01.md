@@ -47,6 +47,7 @@ U6A – 18
 U6A – 19
 (b) the Deans;
 (c) the Executive Director of the Tertiary Education Commission or his representative;
+(ca) the Executive Director of the Quality Assurance Authority or his representative;
 (d) the Head of every other university or his representative;
 (e) the Head of Information Services;
 (f) the Head of Quality Assurance;
@@ -69,10 +70,10 @@ U6A – 19
 (i) all academic matters including the control, general direction and management of any research or resource centre or other teaching and research facility;
 (ii) the institution, alteration, suspension or suppression of teaching posts and the qualifications and experience of the academic staff;
 (b) formulate, modify or revise schemes for the constitution or reconstitution of Faculties and Departments;
-(c) make recommendations to the Board relating to—
-(i) postgraduate teaching and research;
 Université des Mascareignes Act
 U6A – 20
+(c) make recommendations to the Board relating to—
+(i) postgraduate teaching and research;
 (ii) the qualifications to be presented for teaching;
 (iii) the conferment of honorary degrees or other distinctions;
 (iv) the institution and award of fellowships, scholarships, prizes and medals;
