@@ -1,0 +1,6 @@
+# FIFTH SCHEDULE
+
+[Section 24]
+CHAMBER OF BROKERS Notice of auction of shares and debentures To the Registrar-General Date of auction sale Short description of shares or debentures sold No. of shares or debentures sold Price pershare Name of broker effecting the sale Name of broker effecting the purchase Remarks Date ..............................................
+....................................................
+Signature and seal of President (Syndic)
