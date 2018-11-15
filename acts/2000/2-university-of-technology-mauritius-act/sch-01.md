@@ -21,6 +21,7 @@ THE STATUTES OF THE UNIVERSITY OF TECHNOLOGY, MAURITIUS 1. Amendment of Statutes
 (b) the Heads of Schools;
 (c) the Head of Information Services;
 (d) the Executive Director of the Tertiary Education Commission or his representative;
+(da) the Executive Director of the Quality Assurance Authority or his representative;
 (e) the Head of every other tertiary education institution or his representative;
 (f) 3 persons appointed by the Board;
 (g) one person elected by and from the academic staff of each School;
@@ -171,7 +172,7 @@ University of Technology, Mauritius Act
 (b) Nominations shall be in the hands of the Registrar not less than 3 weeks before the date of the election.
 (5) If the number of valid nominations exceeds the number of vacancies, there shall be an election. Voting shall be by secret ballot and shall be organised by the Registrar.
 (6) Electors shall vote by placing the same number of crosses on the ballot paper as there are vacancies. Ballot papers with more or fewer crosses shall be invalid. Counting shall be done by the returning officer who shall also announce the result.
-(7) In the event of a tie, the returning officer shall decide by lot between the candidates tieing, without disclosing, that there has been a tie. The returning officer shall not disclose the number of votes cast, either in whole or for any candidate.
+(7) In the event of a tie, the returning officer shall decide by lot between the candidates tieing, without disclosing that there has been a tie. The returning officer shall not disclose the number of votes cast, either in whole or for any candidate.
 15. Association of students
 (1) Where the students wish to form an association which is to be recognised by the Board as representative of their interests, they shall be required to forward to the Board a copy of the proposed rules of the association for approval.
 (2) Where any rules referred to in subparagraph (1) have been approved, every amendment shall also be required to be forwarded to the Board for approval.
