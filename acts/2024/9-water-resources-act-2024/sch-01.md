@@ -1,0 +1,5 @@
+# SCHEDULE
+
+[Section 6(1)]
+PART I – DAMS, RESERVOIRS AND ASSOCIATED STRUCTURES 1. Arnaud Dam 2. Bagatelle 3. Bois Clair 4. Cascade Diversion Dam 5. Dagotiere 6. La Ferme 7. La Nicoliere 8. La Pipe 9. Magenta 10. Mare aux Vacoas 11. Mare Longue 12. Midlands 13. Municipal Dyke 14. Piton du Milieu 15. Valetta
+PART II – FEEDER CANALS, OTHER CANALS AND PIPELINES 1. Arnaud Diversion Channel 2. Feeder Canal from Cascade Diversion Dam to Bagatelle Dam 3. Headworks Pierrefonds Pipeline to Port Louis 4. La Fenetre Feeder Canal from Riviere du Rempart at Bassin to La Ferme Reservoir 5. La Ferme Canal 6. La Nicoliere Feeder Canal 7. Magenta Canal 8. Parc-aux-Cerfs Canal 9. Pierrefonds Tunnel 10. Pradier Feeder to Arnaud Dam 11. River Chevrettes Diversion Canal 12. River Francoise Diversion Pipeline 13. River Papayes Diversion Canal to Riviere du Rempart 14. River Vacoas Diversion Canal 15. River Vacoas Syphon at Bois Clair 16. Tatamaka Feeder to Mare aux Vacoas Reservoir 17. The Trianon-Grosses Roches Feeder to La Ferme Reservoir
