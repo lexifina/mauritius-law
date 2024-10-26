@@ -1,0 +1,122 @@
+# SECOND SCHEDULE
+
+[Paragraph 4]
+PART I – INCREASE/REDUCTION IN NUMBER OF POSTS
+Office
+Index no.
+No. of posts
+Effective Date
+From
+To
+CHIEF COMMISSIONER’S OFFICE
+CENTRAL ADMINISTRATION
+Administrative Officer
+1/9
+Office Management Executive
+1/14
+FINANCIAL OPERATIONS CADRE
+Assistant Financial Operations Officer 1/54
+MANAGEMENT OF STATE LAND
+Surveyor
+1/81
+ENVIRONMENT DIVISION
+Environment Officer
+1/106
+DEPUTY CHIEF COMMISSIONER’S OFFICE EDUCATION
+Primary School Educator
+1/126
+MECHANICAL WORKSHOP
+Motor Diesel Mechanic
+1/197
+COMMISSION FOR AGRICULTURE, FOOD PRODUCTION, PLANT AND ANIMAL QUARANTINE, COOPERATIVE, FORESTRY, FISHERIES AND MARINE PARKS
+AGRICULTURE
+Insecticide Sprayer Operator
+1/225
+FISHERIES
+Scientific Officer (Fisheries)
+1/242
+Technical Officer (Fisheries)
+1/243
+Fisheries Protection Officer
+1/248
+COMMISSION FOR HEALTH, HOUSING, SOCIAL SECURITY, FIRE SERVICES, MANAGEMENT AND MAINTENANCE OF PRISONS AND PROBATION AND SOCIAL REHABILITATION
+HEALTH
+Medical and Health Officer/Senior Medical and Health Officer
+1/259
+Ward Manager (Male)
+1/270
+Ward Manager (Female)
+1/271
+Senior Midwife (on Shift)
+1/280
+Senior Health Records Clerk
+1/281
+Higher Health Records Clerk
+1/282
+Medical Imaging Technologist
+1/286
+Blood Bank Officer
+1/287
+Midwife
+1/294
+Physiotherapy Assistant
+1/300
+Medical Imaging Assistant
+1/302
+Linen Health Officer
+1/303
+Senior Inspector (Health and Food Safety)
+1/306
+Inspector (Health and Food Safety)
+1/307
+Hospital Administrator
+1/310
+Ambulance Driver (on shift)
+1/320
+Incinerator Operator
+1/323
+Cook (on roster)
+1/327
+01.07.2023
+01.07.2024 Attendant (Hospital Services) (on shift)
+1/329
+HOUSING
+Assistant Housing Officer
+1/332
+SOCIAL SECURITY
+Social Security Officer
+1/338
+FIRE AND RESCUE SERVICE
+Firefighter
+1/347
+COMMISSION FOR WOMEN’S AFFAIRS, FAMILY WELFARE, CHILD DEVELOPMENT, CONSUMER PROTECTION, PRICE FIXING AND HANDICRAFT
+WOMEN’S AFFAIRS, FAMILY WELFARE AND CHILD DEVELOPMENT
+Family Counselling Officer
+1/361
+Family Welfare and Protection Officer 1/362
+CONSUMER PROTECTION DIVISION
+Consumer Affairs Officer
+1/367
+COMMISSION FOR TOURISM, EMPLOYMENT, LABOUR AND INDUSTRIAL RELATIONS, INFORMATION TECHNOLOGY AND TELECOMMUNICATIONS
+EMPLOYMENT
+Employment Officer
+1/378
+LABOUR AND INDUSTRIAL RELATIONS
+Occupational Safety and Health Officer/Senior Occupational Safety and Health Officer
+1/381
+INFORMATION AND COMMUNICATION TECHNOLOGY
+IT Technician (on roster)
+1/389
+COMMISSION FOR YOUTH AND SPORTS, ARTS AND CULTURE, MUSEUMS, ARCHIVES AND HISTORICAL SITES AND BUILDINGS AND LIBRARY SERVICES
+ARTS AND CULTURE DEPARTMENT
+Culture Officer
+1/404
+PART II – NEW POST
+Office
+Index no.
+No. of posts
+Salary code
+COMMISSION FOR WOMEN’S AFFAIRS, FAMILY WELFARE, CHILD DEVELOPMENT, CONSUMER PROTECTION, PRICE FIXING AND HANDICRAFT
+HANDICRAFT
+Sales Person (Ex-SMEDA)
+1/370 21 026 063 _______________
