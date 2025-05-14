@@ -1,6 +1,6 @@
 # The Constitution of Mauritius
 
-Constitution · 4 versions, from 2011-12-12 (latest in force: 2016-12-17) · <https://attorneygeneral.govmu.org/Documents/Laws%20of%20Mauritius/Constitutions/THE%20CONSTITUTION,%20GN%2054%20of%201968.pdf>
+Constitution · 5 versions, from 2011-12-12 (latest in force: 2025-05-14) · <https://attorneygeneral.govmu.org/Documents/Laws%20of%20Mauritius/Constitutions/THE%20CONSTITUTION,%20GN%2054%20of%201968.pdf>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -10,7 +10,7 @@ Constitution · 4 versions, from 2011-12-12 (latest in force: 2016-12-17) · <ht
 | s. 4 | [s-004.md](s-004.md) | 0 |  |
 | s. 5 | [s-005.md](s-005.md) | 0 |  |
 | s. 6 | [s-006.md](s-006.md) | 0 |  |
-| s. 7 | [s-007.md](s-007.md) | 0 |  |
+| s. 7 | [s-007.md](s-007.md) | 1 | 2025-05-14 |
 | s. 8 | [s-008.md](s-008.md) | 1 | 2015-12-10 |
 | s. 9 | [s-009.md](s-009.md) | 0 |  |
 | s. 10 | [s-010.md](s-010.md) | 0 |  |
@@ -139,3 +139,13 @@ Constitution · 4 versions, from 2011-12-12 (latest in force: 2016-12-17) · <ht
 | First Schedule | [sch-01.md](sch-01.md) | 0 |  |
 | Second Schedule | [sch-02.md](sch-02.md) | 0 |  |
 | Third Schedule | [sch-03.md](sch-03.md) | 0 |  |
+
+## Text in force
+
+As amended to the Constitution (Amendment) Act 2025 (Act No. 10 of 2025), in force from 2025-05-14, which repeals section 7(2). The National Assembly's table of Acts (2011 to Act No. 19 of 2026) and the Supreme Court's legislation database list no other Act amending the Constitution since 2016; the Constitution (Amendment) Bill (No. XVI of 2026) had not been published as an Act on 2026-12-10. `tools/constitution/append.py` recreates the 2025 commit from these official texts, retrieved 2026-12-10:
+
+| Source | sha256 |
+| --- | --- |
+| Act No. 10 of 2025, Government Gazette No. 40 of 14 May 2025: <https://supremecourt.govmu.org/system/files/legislation/14624565/no-10-constitution-amendment-act-2025_2.pdf> | `b54a5d3b839b396af6d418122d8fb85c5dba1390258034f2fb56c3a0e45d5418` |
+| Reprint No. 1 of 2025, Government Gazette No. 62 of 26 July 2025: <https://supremecourt.govmu.org/system/files/legislation/15634230/no-1-reprint-constitution-amendment-act-2025.pdf> | `9a6fc8fbc759e9d83a9cbf30c6e2de9883492dd369158912380382b294eff31b` |
+| Revised Laws consolidation (the text to 2011-12-12): <https://attorneygeneral.govmu.org/Documents/Laws%20of%20Mauritius/Constitutions/THE%20CONSTITUTION,%20GN%2054%20of%201968.pdf> | `b2c94e397d8e08aabb41421660b6d8e7d9f8312eab47050b1fc48f5360f7feb2` |
