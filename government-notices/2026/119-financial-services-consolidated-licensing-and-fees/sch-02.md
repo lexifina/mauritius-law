@@ -1,0 +1,4 @@
+# FIRST SCHEDULE
+
+(Rules 4, 8 and 10)
+PART I
