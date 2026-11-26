@@ -1,5 +1,7 @@
 # Mauritius: law history in git
 
+[Français](README.fr.md)
+
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="data/effort-dark.svg">
 <img alt="Mauritian law in this repository: what it holds, changes by the year they took effect, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
@@ -9,7 +11,7 @@ The law of Mauritius as a git history: one file per section, one commit per chan
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Mauritius' national law, which global-law reads at `mauritius/national/acts/`.
 
-**What is in it now:** the Constitution of Mauritius (GN 54 of 1968) alone, in 4 versions from 2011 to 2016: the Attorney General's consolidation in force on 12 December 2011, then the four Acts that amended it since (No. 3 of 2014, which changed no words, No. 30 of 2015, and Nos. 28 and 30 of 2016), one commit each. Act No. 10 of 2025, which repeals s. 7(2), is not applied (see below). [`constitution/README.md`](constitution/README.md) lists every provision, how often it changed and when; [`data/laws.csv`](data/laws.csv) lists every law the record names.
+**What is in it now:** the Constitution of Mauritius (GN 54 of 1968), in 4 versions from 2011 to 2016; the codes and Acts of the Attorney General's Revised Laws of Mauritius (the Code Civil Mauricien, the Criminal Code, the Code de Commerce, the Code de procédure civile, the Companies Act and the rest, as consolidated to 2018), in `acts/`; and the Acts, government notices and proclamations the Supreme Court's legislation database publishes as gazetted, in `acts/`, `government-notices/` and `proclamations/`. The layout is in [`STRUCTURE.md`](STRUCTURE.md). Act No. 10 of 2025, which repeals s. 7(2) of the Constitution, is not applied (see below). [`constitution/README.md`](constitution/README.md) lists every provision, how often it changed and when; [`data/laws.csv`](data/laws.csv) lists every law the record names.
 
 Each section is one file, `constitution/s-<number>.md` (`constitution/s-015.md` is section 15, `s-017-a.md` section 17A), and each Schedule `constitution/sch-01.md` to `sch-03.md`: 135 files (the Fourth Schedule, repealed by Act No. 31 of 2000, has none).
 
@@ -49,6 +51,7 @@ Each commit is dated at noon, Indian/Mauritius, on the day the change took effec
 
 - for an amending Act, the National Assembly's "Date in force" for it, or the Act's own commencement section; for the four Acts here it is the day each was published in the Gazette (Constitution, s. 46(4): no law comes into operation until it is published in the Gazette, unless Parliament postpones it or makes it retrospective);
 - for the oldest version, 12 December 2011, the day from which Act No. 35 of 2011, the latest change the Attorney General's consolidation records, took effect.
+- for `acts/`, `government-notices/` and `proclamations/`: the Government Gazette date printed on the instrument, or, for a Revised Laws consolidation, the latest "w.e.f." date its notes state (see [`STRUCTURE.md`](STRUCTURE.md)).
 
 Each change is credited to the Act whose own text makes it (`Act No. 28 of 2016 <act-2016-28@attorneygeneral.invalid>`). The first version is credited to the publisher, the Attorney General's Office, and its message names the 28 laws its amendment notes list as having produced it (27 Acts from 1982 to 2011 and GN No. 139 of 1992). Act No. 3 of 2014 changed no words: its commit touches no file and names the First Schedule (`Words-changed: no`).
 
@@ -66,7 +69,7 @@ Each change is credited to the Act whose own text makes it (`Act No. 28 of 2016 
 - **History before 12 December 2011.** The Constitution as enacted in 1968 and its amendments to 2011 are not online as dated texts; the 28 laws are named in the first commit, not replayed.
 - **An official text of today.** The Attorney General's consolidation records no change after Act No. 35 of 2011; the text from 2015 on is the replay of the gazetted Acts, not a consolidation anyone has published.
 - **Notes and other material.** The publisher's amendment and editorial notes, footnotes, and the regulations and boundary notices printed in the same PDF are left out. Section 5(3A), which the Privy Council declared void (State v Khoyratty, 2006), is kept as printed, without the note.
-- **Other law.** Only the Constitution is here: no other Act (the Civil Code, the Criminal Code and the Data Protection Act are not built yet), no subsidiary legislation and no case law.
+- **Other law.** The Revised Laws are consolidated texts, one version each (dated to the latest change their notes state), not every past version; Acts, government notices and proclamations before 2024 are login-only on the Supreme Court's database and are not here as gazetted; case law is not in this repository.
 
 ## Sources
 
@@ -74,11 +77,12 @@ Each change is credited to the Act whose own text makes it (`Act No. 28 of 2016 
 | --- | --- | --- | --- |
 | [Laws of Mauritius](https://attorneygeneral.govmu.org/) (Attorney General's Office) | Revised Laws of Mauritius, one PDF per law | no, the current text only | The oldest version; the Office names the LexisNexis Revised Laws of 2016, with their Supplements, as the authoritative text |
 | [Acts as passed and gazetted](https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/acts-2/) (National Assembly) | Acts as published in the Government Gazette, 2010 to 2026 | as published | The amending Acts, and the table of each Act's dates, in force included |
+| [Supreme Court of Mauritius, legislation](https://supremecourt.govmu.org/legislations) | Acts, government notices (regulations, rules, orders) and proclamations as published in the Government Gazette | as published | Public for instruments from 2024 on; older files are login-only and are not taken |
 | [Internet Archive](https://web.archive.org/) | Captures of the Attorney General's site | the Constitution PDF of 21 December 2015 | Confirms the oldest version |
 
 ## Licence
 
-See [`LICENSE`](LICENSE). The texts are official publications of the Government of Mauritius, reproduced with the Attorney General's Office's attribution and under its terms, which allow copies of portions of the laws but not commercial use without the Solicitor General's approval; the history, commit messages, tables and tools are CC0 1.0.
+See [`LICENSE`](LICENSE). The texts are official publications of the Government of Mauritius, reproduced with the Attorney General's Office's and the Supreme Court's attribution and under their terms (the Supreme Court allows reproduction free of charge, accurately and with the source identified), which allow copies of portions of the laws but not commercial use without the Solicitor General's approval; the history, commit messages, tables and tools are CC0 1.0.
 
 No AI model wrote, translated or corrected legal text; the scripts that read the sources and build this repository were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
