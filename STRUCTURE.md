@@ -18,7 +18,7 @@ One folder per instrument, by type and year; one file per section.
 - Files: `s-001.md` section 1, `s-039-a.md` section 39A; codes `art-0001.md` (article 1); regulations `r-001.md`;
   other numbered paragraphs `p-001.md`; schedules `sch-01.md`. When a text could not be cut into sections it is one
   file, `text.md`. Each folder has a `README.md` with the title and every version: day, kind and source.
-- No folder holds more than 1,000 entries (the largest year of government notices holds about 450).
+- No folder holds more than 1,000 entries: a text with more than 900 units keeps them in subfolders by the thousand (`acts/1808/code-civil-mauricien/art-1000-1999/art-1382.md`); the largest year of government notices holds about 450.
 
 ## Commits
 
