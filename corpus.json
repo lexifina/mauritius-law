@@ -1,0 +1,34 @@
+{
+  "corpus": "mu/national/acts",
+  "name": "Mauritian law: the Constitution, the Revised Laws (codes and Acts, consolidated) and the Acts, government notices and proclamations as gazetted",
+  "label": "Mauritius",
+  "language": "en",
+  "history_from": "2011-12-12",
+  "history_note": "Constitution from the 2011 consolidation; Revised Laws one consolidated version each (to 2018); gazetted instruments from 2024 (older ones login-only at the Supreme Court)",
+  "built": "2026-11-26",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-evidence",
+      "Published",
+      "Source",
+      "Record",
+      "Kind",
+      "Publisher"
+    ],
+    "time": "12:00 Indian/Mauritius (UTC+4; UTC+5 from 26 October 2008 to 29 March 2009)"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the instrument (Act, GN or Proclamation number) for gazetted texts; the Attorney General's Office for Revised Laws consolidations",
+  "citation": {
+    "file": "acts/(?P<year>[0-9]{4})/(?P<n>[0-9]+)-[^/]+/",
+    "cites": "Act No\\.? {n} of {year}",
+    "note": "an Act is cited by number and year; government notices are GN No. n of year (government-notices/)"
+  },
+  "sources": [
+    "https://attorneygeneral.govmu.org",
+    "https://supremecourt.govmu.org/legislations",
+    "https://mauritiusassembly.govmu.org"
+  ]
+}

@@ -1,5 +1,18 @@
 # How this repository was made (Mauritius)
 
+## acts/, government-notices/, proclamations/ (build of 26 November 2026)
+
+Built by Lexifina's `mu_build.py` (Lexifina's build scripts), reading only text layers (no OCR):
+
+| Source | Address | What is taken | Terms |
+| --- | --- | --- | --- |
+| Attorney General's Office, Revised Laws of Mauritius | <https://attorneygeneral.govmu.org/Pages/Laws%20of%20Mauritius/A-Z%20Acts/ActsAZ.aspx> | every Act PDF listed A to Z (652 files), one consolidated version each | non-commercial copying allowed; the repository is public and free, the text unaltered, the source in every commit |
+| Supreme Court of Mauritius, legislation database | <https://supremecourt.govmu.org/legislations> | 'Original' Acts, Regulations (Government Notices) and Proclamations whose PDF is public (from 2024 on) | reproduction free of charge, accurately, with the source identified (<https://supremecourt.govmu.org/basic-page/4527>) |
+
+Text: the PDF text layer (PyMuPDF), running heads, page numbers and the Revised Laws' bracketed amendment notes removed, hard-wrapped lines joined into paragraphs, cut into one file per section. Dates: see [`STRUCTURE.md`](STRUCTURE.md).
+
+## Constitution (build of 28 October 2026)
+
 This file is written by the build on 2026-10-28, the day the source data was retrieved.
 
 ## Sources
