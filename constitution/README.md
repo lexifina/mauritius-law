@@ -149,3 +149,5 @@ As amended to the Constitution (Amendment) Act 2025 (Act No. 10 of 2025), in for
 | Act No. 10 of 2025, Government Gazette No. 40 of 14 May 2025: <https://supremecourt.govmu.org/system/files/legislation/14624565/no-10-constitution-amendment-act-2025_2.pdf> | `b54a5d3b839b396af6d418122d8fb85c5dba1390258034f2fb56c3a0e45d5418` |
 | Reprint No. 1 of 2025, Government Gazette No. 62 of 26 July 2025: <https://supremecourt.govmu.org/system/files/legislation/15634230/no-1-reprint-constitution-amendment-act-2025.pdf> | `9a6fc8fbc759e9d83a9cbf30c6e2de9883492dd369158912380382b294eff31b` |
 | Revised Laws consolidation (the text to 2011-12-12): <https://attorneygeneral.govmu.org/Documents/Laws%20of%20Mauritius/Constitutions/THE%20CONSTITUTION,%20GN%2054%20of%201968.pdf> | `b2c94e397d8e08aabb41421660b6d8e7d9f8312eab47050b1fc48f5360f7feb2` |
+
+- [notes.json](notes.json): the amendment notes printed under each section in the Revised Laws text (to 2011), word for word; written by tools/constitution/notes.py. Later amendments are in the table above.
